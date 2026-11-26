@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "app": {
+    "id": "nodial",
+    "name": "nodial",
+    "version": "0.0.1",
+    "description": {
+      "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
+      "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
+    }
+  },
+  "resources": {
+    "logo": {
+      "path": "boutique/nodial.png",
+      "url": "https://raw.githubusercontent.com/Matthmusic/nodial_release/main/boutique/nodial.png"
+    },
+    "icon": {
+      "path": "boutique/nodial.ico",
+      "url": "https://raw.githubusercontent.com/Matthmusic/nodial_release/main/boutique/nodial.ico"
+    }
+  },
+  "detection": {
+    "windows": {
+      "files": [
+        { "path": "%LOCALAPPDATA%\\Programs\\nodial\\nodial.exe", "description": "Installation standard (pour l'utilisateur)" },
+        { "path": "C:\\Program Files\\nodial\\nodial.exe", "description": "Installation pour tous les utilisateurs" }
+      ],
+      "directories": [
+        { "path": "%APPDATA%\\nodial", "description": "Dossier de données utilisateur" },
+        { "path": "%LOCALAPPDATA%\\nodial-updater", "description": "Dossier de mise à jour automatique" }
+      ],
+      "registry": []
+    },
+    "priority": "files"
+  },
+  "metadata": {
+    "author": { "name": "Matthmusic", "url": "https://github.com/Matthmusic" },
+    "category": "Professionnel",
+    "tags": ["electrical", "engineering", "cables", "conduits", "fourreaux", "chambres de tirage", "VRD", "CAD", "génie électrique", "TONTONKAD"],
+    "repository": { "type": "github", "url": "https://github.com/Matthmusic/nodial_release", "branch": "main" },
+    "license": "Propriétaire",
+    "compatibility": { "os": ["windows"], "minVersion": "Windows 10" }
+  },
+  "installation": {
+    "type": "installer",
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/latest/download/nodial-Setup-0.0.1.exe"
+  },
+  "changelog": {
+    "0.0.1": {
+      "date": "2026-11-26",
+      "changes": [
+        "Première version de nodial, successeur de TONTONKAD : vos projets, catalogues et réglages TONTONKAD sont repris",
+        "Éditeur de coupe : boîtes, conduits, chemins de câble, faces de chambre ; ranger, réduire, gravité, ORTHO, OSNAP, grille ; inventaire et placement automatique",
+        "Réseau : synoptique 2D et isométrique, vue chambre, répartition des fourreaux par tronçon, continuité et métré",
+        "BIG BRAIN et import Caneco ; liaisons enregistrées dans le projet",
+        "Dossiers PDF (coupe, synoptique, chambres A3, coupes, tableaux) et DXF AutoCAD / ZWCAD",
+        "Organisation partagée chiffrée : entreprise, clients, collaborateurs, initiales dans le cartouche",
+        "Dispositions de l'interface au choix, manuel intégré, serveur MCP pour Claude, mise à jour proposée à l'ouverture"
+      ]
+    }
+  }
+}
