@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.1",
+    "version": "0.0.1-beta.3",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -23,40 +23,102 @@
   "detection": {
     "windows": {
       "files": [
-        { "path": "%LOCALAPPDATA%\\Programs\\nodial\\nodial.exe", "description": "Installation standard (pour l'utilisateur)" },
-        { "path": "C:\\Program Files\\nodial\\nodial.exe", "description": "Installation pour tous les utilisateurs" }
+        {
+          "path": "%LOCALAPPDATA%\\Programs\\nodial\\nodial.exe",
+          "description": "Installation standard (pour l'utilisateur)"
+        },
+        {
+          "path": "C:\\Program Files\\nodial\\nodial.exe",
+          "description": "Installation pour tous les utilisateurs"
+        }
       ],
       "directories": [
-        { "path": "%APPDATA%\\nodial", "description": "Dossier de données utilisateur" },
-        { "path": "%LOCALAPPDATA%\\nodial-updater", "description": "Dossier de mise à jour automatique" }
+        {
+          "path": "%APPDATA%\\nodial",
+          "description": "Dossier de données utilisateur"
+        },
+        {
+          "path": "%LOCALAPPDATA%\\nodial-updater",
+          "description": "Dossier de mise à jour automatique"
+        }
       ],
       "registry": []
     },
     "priority": "files"
   },
   "metadata": {
-    "author": { "name": "Matthmusic", "url": "https://github.com/Matthmusic" },
+    "author": {
+      "name": "Matthmusic",
+      "url": "https://github.com/Matthmusic"
+    },
     "category": "Professionnel",
-    "tags": ["electrical", "engineering", "cables", "conduits", "fourreaux", "chambres de tirage", "VRD", "CAD", "génie électrique", "TONTONKAD"],
-    "repository": { "type": "github", "url": "https://github.com/Matthmusic/nodial_release", "branch": "main" },
+    "tags": [
+      "electrical",
+      "engineering",
+      "cables",
+      "conduits",
+      "fourreaux",
+      "chambres de tirage",
+      "VRD",
+      "CAD",
+      "génie électrique",
+      "TONTONKAD"
+    ],
+    "repository": {
+      "type": "github",
+      "url": "https://github.com/Matthmusic/nodial_release",
+      "branch": "main"
+    },
     "license": "Propriétaire",
-    "compatibility": { "os": ["windows"], "minVersion": "Windows 10" }
+    "compatibility": {
+      "os": [
+        "windows"
+      ],
+      "minVersion": "Windows 10"
+    }
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/latest/download/nodial-Setup-0.0.1.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.3/nodial-Setup-0.0.1-beta.3.exe"
   },
   "changelog": {
-    "0.0.1": {
+    "0.0.1-beta.3": {
+      "date": "2026-11-27",
+      "changes": [
+        "Disposition B par défaut (la disposition D « ruban » est retirée) ; double-clic dans le vide de la coupe, de la chambre ou du synoptique pour passer en grand et revenir",
+        "PDF : coupes dessinées comme dans nodial ; situation du tronçon en isométrique à la place de la vue 3D ; cartouche sur chaque page du synoptique ; réserves dans les tableaux des chambres",
+        "Synoptique : sélection multiple (cadre, Ctrl / Maj + clic), copier-coller d'éléments entre projets, recherche Ctrl + F, clic droit pour ajouter un élément, surbrillance au survol, infobulles des tronçons",
+        "Synoptique : alertes sur le dessin (chambre qui ne tient pas, tronçon sans longueur, liaisons discontinues) ; longueur de plusieurs tronçons en une fois",
+        "Isométrique : clic sur un élément pour afficher sa coupe et sa vue, sélection multiple, limites des bandes du PDF, côtés 1 à 4 en couleur",
+        "Liaisons en éventail quand plusieurs tronçons partent du même côté d'une chambre ; clic sur une sortie ou un coffret pour afficher sa coupe (reclic : tronçon suivant)",
+        "Vue 4 côtés : masques dans le sens de leur coupe, côté survolé en couleur ; annuler / refaire suivent la zone de travail (synoptique ou coupe)",
+        "Fenêtre PDF : aperçu des pages avant l'export"
+      ]
+    },
+    "0.0.1-beta.2": {
+      "date": "2026-11-27",
+      "changes": [
+        "Disposition B « Réseau d'abord » refaite : synoptique en haut, coupe et chambre du tronçon côte à côte en dessous, panneau du synoptique à droite ; clic sur un tronçon ou une chambre pour les afficher, clic sur un côté de la chambre pour mettre sa coupe à côté",
+        "Coupe ou chambre « en grand » depuis un bandeau dans leur case ; synoptique en grand au double-clic dans le vide",
+        "Vue chambre : bascule Dessus / 4 côtés (masques en 2 × 2 comme la page chambre du PDF, dans le sens de leur coupe)",
+        "Synoptique : Suppr, Ctrl+Z / Ctrl+Y et Échap ; zoom étendu (tout le réseau) au double-clic molette ; la vue se recentre sur un élément ajouté hors du cadre",
+        "Contrôles de vue revus : déplacement au clic molette (dans le bon sens, fluide), double-clic molette pour recadrer, poignées de la boîte verrouillées par défaut (cadenas sous « Recadrer »)",
+        "Thème clair / sombre appliqué aussi au dessin de la coupe, au synoptique et à la vue chambre",
+        "Réseau beaucoup plus fluide sur les gros projets (calculs mis en cache)"
+      ]
+    },
+    "0.0.1-beta.1": {
       "date": "2026-11-26",
       "changes": [
-        "Première version de nodial, successeur de TONTONKAD : vos projets, catalogues et réglages TONTONKAD sont repris",
+        "Version d'essai (bêta) de nodial, successeur de TONTONKAD : vos projets, catalogues et réglages TONTONKAD sont repris",
         "Éditeur de coupe : boîtes, conduits, chemins de câble, faces de chambre ; ranger, réduire, gravité, ORTHO, OSNAP, grille ; inventaire et placement automatique",
         "Réseau : synoptique 2D et isométrique, vue chambre, répartition des fourreaux par tronçon, continuité et métré",
         "BIG BRAIN et import Caneco ; liaisons enregistrées dans le projet",
         "Dossiers PDF (coupe, synoptique, chambres A3, coupes, tableaux) et DXF AutoCAD / ZWCAD",
         "Organisation partagée chiffrée : entreprise, clients, collaborateurs, initiales dans le cartouche",
-        "Dispositions de l'interface au choix, manuel intégré, serveur MCP pour Claude, mise à jour proposée à l'ouverture"
+        "Dispositions de l'interface au choix, manuel intégré, serveur MCP pour Claude, mise à jour proposée à l'ouverture",
+        "Aide intégrée par questions (« Comment… »), avec recherche, et visite guidée de l'écran au premier démarrage",
+        "Couleur des PDF au choix de l'organisation (cuivre nodial par défaut)"
       ]
     }
   }
