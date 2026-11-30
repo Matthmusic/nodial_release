@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.1-beta.6",
+    "version": "0.0.1-beta.7",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,14 +79,22 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.6/nodial-Setup-0.0.1-beta.6.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.7/nodial-Setup-0.0.1-beta.7.exe"
   },
   "changelog": {
+    "0.0.1-beta.7": {
+      "date": "2026-11-30",
+      "changes": [
+        "Coupes : côtés des chambres aux deux bouts du tronçon et tableau du contenu de chaque fourreau, avec son taux d'occupation, dans l'app et dans le PDF",
+        "Paramètres › Plans CAO : préfixe des calques des DXF et des dessins CAO réglable (_NODIAL_ par défaut)",
+        "Synoptique : panneau allégé (boutons d'ajout retirés)"
+      ]
+    },
     "0.0.1-beta.6": {
       "date": "2026-11-30",
       "changes": [
         "Licences : 30 jours d'essai à la création de l'organisation, puis lecture seule (ouvrir et exporter) tant qu'aucune licence n'est importée",
-        "Organisation › Licence : état de la licence, sièges utilisés, import du fichier .nodial-licence et demande de licence à envoyer à CEA (fichier ou texte)",
+        "Organisation › Licence : état de la licence, sièges utilisés, import du fichier .nodial-licence et demande de licence à envoyer à nodial (fichier ou texte)",
         "Sièges = comptes actifs : ajout ou réactivation d'un compte refusés au-delà ; à l'échéance, 30 jours de grâce avec rappel",
         "Sans licence valide, les PDF et les DXF portent un filigrane « Version d'essai » ou « Sans licence » ; avec licence, le titulaire est indiqué en pied de page",
         "Bandeau de rappel en fin d'essai ou de licence, et pastille « Essai » dans la barre du haut"
