@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.1-beta.8",
+    "version": "0.0.1-beta.9",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,22 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.8/nodial-Setup-0.0.1-beta.8.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.9/nodial-Setup-0.0.1-beta.9.exe"
   },
   "changelog": {
+    "0.0.1-beta.9": {
+      "date": "2026-12-01",
+      "changes": [
+        "Synoptique : dézoom libre, ajout d'une chambre au clic droit à l'endroit voulu, « Relier à… » et liaison tirée depuis le bord",
+        "Liaisons : tracé en équerre, direct ou en courbe (clic droit sur la liaison), départ au milieu du côté, départs répartis quand plusieurs liaisons partagent un côté, étiquette au milieu",
+        "Côtés des chambres 1 à 4 en couleur (encart fixe, pastilles sur la liaison choisie), changement de côté à la souris",
+        "Isométrique : passage animé depuis la 2D, chambre sélectionnée qui brille, déplacement des chambres (aussi en groupe), cadre de sélection, clic droit et changement de côté",
+        "Rotation d'une chambre : le rectangle tourne, pas les nappes ; la hauteur reste la même en isométrique",
+        "Coupe vue dans la face de la chambre sélectionnée",
+        "Interface : boutons et champs revus",
+        "Claude (MCP) : forme des tracés dans l'étude de réseau"
+      ]
+    },
     "0.0.1-beta.8": {
       "date": "2026-12-01",
       "changes": [
