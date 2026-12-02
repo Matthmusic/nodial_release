@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.1-beta.25",
+    "version": "0.0.1",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,22 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.25/nodial-Setup-0.0.1-beta.25.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1/nodial-Setup-0.0.1.exe"
   },
   "changelog": {
+    "0.0.1": {
+      "date": "2026-12-02",
+      "changes": [
+        "Première version stable de nodial, successeur de TONTONKAD",
+        "Coupes de fourreaux et de câbles, BIG BRAIN (répartition automatique), import des notes de calcul Caneco",
+        "Réseaux : synoptique 2D et isométrique, chambres préfabriquées ou maçonnées (rotation, plusieurs tronçons par côté), coffrets, continuité des liaisons, métré",
+        "Exports PDF (dossiers de réseau, chambres, coupes, cartouche de l'entreprise) et DXF (AutoCAD, ZWCAD)",
+        "Organisation partagée chiffrée : comptes, entreprise, clients ; projets partagés avec verrou « ouvert par »",
+        "Licences : 30 jours d'essai, sièges, demande de licence depuis l'application",
+        "Claude (MCP) : études de masques et de réseaux, projet .nodial à ouvrir dans l'application",
+        "Mises à jour automatiques signées"
+      ]
+    },
     "0.0.1-beta.25": {
       "date": "2026-12-02",
       "changes": [
