@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.1-beta.23",
+    "version": "0.0.1-beta.24",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,17 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.23/nodial-Setup-0.0.1-beta.23.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.1-beta.24/nodial-Setup-0.0.1-beta.24.exe"
   },
   "changelog": {
+    "0.0.1-beta.24": {
+      "date": "2026-12-02",
+      "changes": [
+        "Coupe : dans une nappe serrée, les numéros des fourreaux restent visibles (plus cachés par la rangée du dessus)",
+        "Synoptique : l'étiquette d'un tronçon entre deux éléments rapprochés ne recouvre plus un élément",
+        "Sécurité : nodial ne peut plus être piloté de l'extérieur par une option de débogage"
+      ]
+    },
     "0.0.1-beta.23": {
       "date": "2026-12-02",
       "changes": [
