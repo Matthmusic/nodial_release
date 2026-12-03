@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.2-beta.3",
+    "version": "0.0.2-beta.4",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,21 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.3/nodial-Setup-0.0.2-beta.3.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.4/nodial-Setup-0.0.2-beta.4.exe"
   },
   "changelog": {
+    "0.0.2-beta.4": {
+      "date": "2026-12-03",
+      "changes": [
+        "Panneau du synoptique refondu : onglets Sélection et Réseau, fiche de l'élément, réglages groupés ; colonne redimensionnable",
+        "Clic droit sur un fourreau ou un câble : changer sa taille en gardant libellé, couleur et liaison ; fenêtre plus claire, placée à côté du clic",
+        "Remplissage rapide : tri sans neutre et mono",
+        "Ctrl + X : couper, dans la coupe et le synoptique",
+        "Au-delà de 16 liaisons : fourreaux hachurés (obliques, puis croisés)",
+        "Sortie ou armoire sélectionnée : ce qui l'alimente en vert, ce qu'elle distribue en violet ; sa chambre la plus proche s'affiche en 3D",
+        "Double-clic autour de la chambre en 3D : en grand, puis retour"
+      ]
+    },
     "0.0.2-beta.3": {
       "date": "2026-12-03",
       "changes": [
