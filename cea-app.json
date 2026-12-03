@@ -4,10 +4,10 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.2-beta.5",
+    "version": "0.0.2-beta.6",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
-      "long": "nodial (successeur de TONTONKAD) dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
+      "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
     }
   },
   "resources": {
@@ -79,9 +79,19 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.5/nodial-Setup-0.0.2-beta.5.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.6/nodial-Setup-0.0.2-beta.6.exe"
   },
   "changelog": {
+    "0.0.2-beta.6": {
+      "date": "2026-12-03",
+      "changes": [
+        "Croquis (Ctrl+K) : fenêtre volante pour une coupe rapide hors projet, à poser sur un autre écran et à envoyer au projet",
+        "Synoptique, coupe et chambre détachables dans leur propre fenêtre, toujours liées au projet (sélection et annulation partagées)",
+        "Barre du haut réorganisée : menus Projet et Exporter, Croquis et réglages en icônes, nom du projet affiché en entier",
+        "Fenêtre Projets plus lisible ; les anciens projets s'importent depuis « Anciens projets »",
+        "Nouvelle animation d'ouverture : un réseau de nœuds qui se resserre en cube, identique sur tous les écrans"
+      ]
+    },
     "0.0.2-beta.5": {
       "date": "2026-12-03",
       "changes": [
