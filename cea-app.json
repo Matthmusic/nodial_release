@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.2-beta.7",
+    "version": "0.0.2-beta.8",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,48 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.7/nodial-Setup-0.0.2-beta.7.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.8/nodial-Setup-0.0.2-beta.8.exe"
   },
   "changelog": {
+    "0.0.2-beta.8": {
+      "date": "2026-12-04",
+      "nouveautes": [
+        "! Supprimer une chambre ne coupe plus le réseau : chaque liaison qui la traversait est recollée sur un tronçon direct, avec une fenêtre de confirmation et l'aperçu des deux façons de supprimer",
+        "! Notes épinglées sur le synoptique, les coupes et les chambres (vue de dessus et 3D), avec initiales et heure ; imprimées sur le PDF si on le souhaite (option générale dans Contenu)",
+        "Synoptique : mode dessin pour poser des zones de fond nommées (ellipse, rectangle arrondi, tracé libre lissé), avec aimantation aux éléments et grille",
+        "Chambre : bouton « Adapter la chambre » qui réduit les coupes qui y arrivent puis remet la chambre au plus juste (plus petit modèle, ou maçonnée recalculée)",
+        "Dossier PDF : dans l'aperçu, on coche les pages à exporter ; un logo nodial pulse le temps que les pages se préparent",
+        "Claude (MCP) : choisit les modèles de chambres et d'armoires dans le catalogue, règle les armoires, et demande votre accord dans une fenêtre nodial avant de toucher au projet"
+      ],
+      "ameliorations": [
+        "! Boutons de calcul automatique (Ranger, Réduire, Recalculer, Optimiser, Adapter…) en violet, et grisés quand ils ne changeraient rien",
+        "Choix du modèle de chambre ou d'armoire : liste plus lisible, compatibles et trop petits bien séparés",
+        "Notes et zones : Suppr, Ctrl+C, Ctrl+X, Ctrl+V et Ctrl+D, d'une vue à l'autre",
+        "Vue chambre : Dessus / 4 côtés / 3D en haut au centre, Note en haut à gauche, Traversées et Liaisons à droite en 3D, repère du nord en bas à droite",
+        "Aperçu « Ajuster la boîte » : s'ouvre à côté de la coupe et se déplace à la souris (double-clic : remis en place)",
+        "Fenêtre de mise à jour : nouveautés d'abord, améliorations puis corrections, l'essentiel en orange",
+        "Visites guidées mises à jour"
+      ],
+      "corrections": [
+        "Clic sur les commandes de la vue chambre (rotation, cadenas) : ne crée plus de note par erreur"
+      ],
+      "changes": [
+        "Supprimer une chambre ne coupe plus le réseau : chaque liaison qui la traversait est recollée sur un tronçon direct, avec une fenêtre de confirmation et l'aperçu des deux façons de supprimer",
+        "Notes épinglées sur le synoptique, les coupes et les chambres (vue de dessus et 3D), avec initiales et heure ; imprimées sur le PDF si on le souhaite (option générale dans Contenu)",
+        "Synoptique : mode dessin pour poser des zones de fond nommées (ellipse, rectangle arrondi, tracé libre lissé), avec aimantation aux éléments et grille",
+        "Chambre : bouton « Adapter la chambre » qui réduit les coupes qui y arrivent puis remet la chambre au plus juste (plus petit modèle, ou maçonnée recalculée)",
+        "Dossier PDF : dans l'aperçu, on coche les pages à exporter ; un logo nodial pulse le temps que les pages se préparent",
+        "Claude (MCP) : choisit les modèles de chambres et d'armoires dans le catalogue, règle les armoires, et demande votre accord dans une fenêtre nodial avant de toucher au projet",
+        "Boutons de calcul automatique (Ranger, Réduire, Recalculer, Optimiser, Adapter…) en violet, et grisés quand ils ne changeraient rien",
+        "Choix du modèle de chambre ou d'armoire : liste plus lisible, compatibles et trop petits bien séparés",
+        "Notes et zones : Suppr, Ctrl+C, Ctrl+X, Ctrl+V et Ctrl+D, d'une vue à l'autre",
+        "Vue chambre : Dessus / 4 côtés / 3D en haut au centre, Note en haut à gauche, Traversées et Liaisons à droite en 3D, repère du nord en bas à droite",
+        "Aperçu « Ajuster la boîte » : s'ouvre à côté de la coupe et se déplace à la souris (double-clic : remis en place)",
+        "Fenêtre de mise à jour : nouveautés d'abord, améliorations puis corrections, l'essentiel en orange",
+        "Visites guidées mises à jour",
+        "Clic sur les commandes de la vue chambre (rotation, cadenas) : ne crée plus de note par erreur"
+      ]
+    },
     "0.0.2-beta.7": {
       "date": "2026-12-03",
       "changes": [
