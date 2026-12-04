@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.2-beta.8",
+    "version": "0.0.3",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,58 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.2-beta.8/nodial-Setup-0.0.2-beta.8.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.3/nodial-Setup-0.0.3.exe"
   },
   "changelog": {
+    "0.0.3": {
+      "date": "2026-12-04",
+      "nouveautes": [
+        "! Claude (MCP) travaille directement dans le projet ouvert : réseau, chambres, armoires, fourreaux, voies des liaisons ; chaque modification s'annule par Ctrl+Z, et nodial demande votre accord avant",
+        "! Voies des liaisons : optimisation qui réduit les croisements dans les chambres ; suivre une liaison (touche S) de chambre en chambre, avec des comètes sur le synoptique",
+        "! Supprimer une chambre ne coupe plus le réseau : chaque liaison qui la traversait est recollée, après confirmation",
+        "Notes épinglées sur le synoptique, les coupes et les chambres (dessus et 3D), imprimées sur le PDF si on le souhaite",
+        "Synoptique : zones de fond nommées (ellipse, rectangle arrondi, tracé libre), aimantation et grille",
+        "Croquis (Ctrl+K) : fenêtre volante pour une coupe rapide hors projet ; synoptique, coupe et chambre détachables dans leur propre fenêtre",
+        "Armoires, coffrets, tableaux et bornes : masque posé depuis le bas, catalogue des modèles",
+        "Chambre : « Adapter la chambre » la remet au plus juste ; en 3D, on passe à la chambre voisine en suivant la tranchée",
+        "Réglages : remplissage max et Ø max des fourreaux (bureau, projet, masque), Recalculer le masque ou tout le projet",
+        "Dossier PDF : choix des pages à exporter dans l'aperçu"
+      ],
+      "ameliorations": [
+        "Boutons de calcul automatique en violet, grisés quand ils ne changeraient rien",
+        "Panneau du synoptique refondu (Sélection / Réseau), barre du haut en menus Projet et Exporter",
+        "Clic droit sur un fourreau ou un câble : changer sa taille ; Ctrl+X pour couper partout",
+        "Choix du modèle de chambre ou d'armoire plus lisible",
+        "Liaisons : 16 couleurs, puis zébré et pointillé ; au-delà de 16 liaisons, fourreaux hachurés",
+        "Fenêtre de mise à jour en rubriques, l'essentiel en orange",
+        "Nouvelle animation d'ouverture"
+      ],
+      "corrections": [
+        "Boîte : les poignées gauche et haute suivent la souris, le panneau des dimensions ne saute plus",
+        "Claude (MCP) retrouve nodial ouvert sur le poste"
+      ],
+      "changes": [
+        "Claude (MCP) travaille directement dans le projet ouvert : réseau, chambres, armoires, fourreaux, voies des liaisons ; chaque modification s'annule par Ctrl+Z, et nodial demande votre accord avant",
+        "Voies des liaisons : optimisation qui réduit les croisements dans les chambres ; suivre une liaison (touche S) de chambre en chambre, avec des comètes sur le synoptique",
+        "Supprimer une chambre ne coupe plus le réseau : chaque liaison qui la traversait est recollée, après confirmation",
+        "Notes épinglées sur le synoptique, les coupes et les chambres (dessus et 3D), imprimées sur le PDF si on le souhaite",
+        "Synoptique : zones de fond nommées (ellipse, rectangle arrondi, tracé libre), aimantation et grille",
+        "Croquis (Ctrl+K) : fenêtre volante pour une coupe rapide hors projet ; synoptique, coupe et chambre détachables dans leur propre fenêtre",
+        "Armoires, coffrets, tableaux et bornes : masque posé depuis le bas, catalogue des modèles",
+        "Chambre : « Adapter la chambre » la remet au plus juste ; en 3D, on passe à la chambre voisine en suivant la tranchée",
+        "Réglages : remplissage max et Ø max des fourreaux (bureau, projet, masque), Recalculer le masque ou tout le projet",
+        "Dossier PDF : choix des pages à exporter dans l'aperçu",
+        "Boutons de calcul automatique en violet, grisés quand ils ne changeraient rien",
+        "Panneau du synoptique refondu (Sélection / Réseau), barre du haut en menus Projet et Exporter",
+        "Clic droit sur un fourreau ou un câble : changer sa taille ; Ctrl+X pour couper partout",
+        "Choix du modèle de chambre ou d'armoire plus lisible",
+        "Liaisons : 16 couleurs, puis zébré et pointillé ; au-delà de 16 liaisons, fourreaux hachurés",
+        "Fenêtre de mise à jour en rubriques, l'essentiel en orange",
+        "Nouvelle animation d'ouverture",
+        "Boîte : les poignées gauche et haute suivent la souris, le panneau des dimensions ne saute plus",
+        "Claude (MCP) retrouve nodial ouvert sur le poste"
+      ]
+    },
     "0.0.2-beta.8": {
       "date": "2026-12-04",
       "nouveautes": [
