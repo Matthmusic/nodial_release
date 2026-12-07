@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.4-beta.1",
+    "version": "0.0.4-beta.2",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,35 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.4-beta.1/nodial-Setup-0.0.4-beta.1.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.4-beta.2/nodial-Setup-0.0.4-beta.2.exe"
   },
   "changelog": {
+    "0.0.4-beta.2": {
+      "date": "2026-12-07",
+      "nouveautes": [
+        "! Dossier PDF : historique des indices (date, auteur, modifications), imprimé au-dessus du cartouche du synoptique",
+        "! Synoptique A2 et plus : colonne de droite en deux panneaux A4 (cartouche en bas, indices au-dessus), lisibles une fois le plan plié",
+        "Dossier PDF : le cartouche se remplit directement dans ses cases (renommer, déplacer, élargir, ajouter, retirer)",
+        "Aperçu des pages : vignettes plus grandes et loupe en plein écran, avec zoom et passage d'une page à l'autre"
+      ],
+      "ameliorations": [
+        "Dossier PDF : fenêtre plus grande, de taille fixe d'un onglet à l'autre ; parties du dossier présentées plus clairement",
+        "Dossier PDF : les titres trop longs sont réduits pour tenir en haut des pages",
+        "Optimiser les voies est grisé quand il n'y a plus rien à optimiser",
+        "Fenêtre Projets : vignettes de réseau lisibles (branches et chambres visibles)"
+      ],
+      "corrections": [],
+      "changes": [
+        "Dossier PDF : historique des indices (date, auteur, modifications), imprimé au-dessus du cartouche du synoptique",
+        "Synoptique A2 et plus : colonne de droite en deux panneaux A4 (cartouche en bas, indices au-dessus), lisibles une fois le plan plié",
+        "Dossier PDF : le cartouche se remplit directement dans ses cases (renommer, déplacer, élargir, ajouter, retirer)",
+        "Aperçu des pages : vignettes plus grandes et loupe en plein écran, avec zoom et passage d'une page à l'autre",
+        "Dossier PDF : fenêtre plus grande, de taille fixe d'un onglet à l'autre ; parties du dossier présentées plus clairement",
+        "Dossier PDF : les titres trop longs sont réduits pour tenir en haut des pages",
+        "Optimiser les voies est grisé quand il n'y a plus rien à optimiser",
+        "Fenêtre Projets : vignettes de réseau lisibles (branches et chambres visibles)"
+      ]
+    },
     "0.0.4-beta.1": {
       "date": "2026-12-04",
       "nouveautes": [],
