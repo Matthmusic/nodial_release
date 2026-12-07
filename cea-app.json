@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.4-beta.2",
+    "version": "0.0.4-beta.3",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,31 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.4-beta.2/nodial-Setup-0.0.4-beta.2.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.4-beta.3/nodial-Setup-0.0.4-beta.3.exe"
   },
   "changelog": {
+    "0.0.4-beta.3": {
+      "date": "2026-12-07",
+      "nouveautes": [],
+      "ameliorations": [
+        "! Cartouche : une valeur trop longue (nom du projet…) passe sur deux lignes au lieu d'être coupée",
+        "Indices du plan : le premier indice est créé avec « Création du document » déjà écrit",
+        "Indices du plan : les modifications trop longues passent aussi sur deux lignes",
+        "Cartouche : colonnes des libellés alignées sur toutes les lignes",
+        "Aperçu des pages : « Réalisé avec nodial » et son logo, comme dans le PDF"
+      ],
+      "corrections": [
+        "Synoptique A2 et plus : la mention « Réalisé avec nodial » n'est plus cachée par le cartouche"
+      ],
+      "changes": [
+        "Cartouche : une valeur trop longue (nom du projet…) passe sur deux lignes au lieu d'être coupée",
+        "Indices du plan : le premier indice est créé avec « Création du document » déjà écrit",
+        "Indices du plan : les modifications trop longues passent aussi sur deux lignes",
+        "Cartouche : colonnes des libellés alignées sur toutes les lignes",
+        "Aperçu des pages : « Réalisé avec nodial » et son logo, comme dans le PDF",
+        "Synoptique A2 et plus : la mention « Réalisé avec nodial » n'est plus cachée par le cartouche"
+      ]
+    },
     "0.0.4-beta.2": {
       "date": "2026-12-07",
       "nouveautes": [
