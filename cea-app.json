@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.4-beta.4",
+    "version": "0.0.5",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,54 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.4-beta.4/nodial-Setup-0.0.4-beta.4.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.5/nodial-Setup-0.0.5.exe"
   },
   "changelog": {
+    "0.0.5": {
+      "date": "2026-12-07",
+      "nouveautes": [
+        "! Dossier PDF : historique des indices (date, auteur, modifications), imprimé au-dessus du cartouche du synoptique ; le premier indice vaut « Création du document »",
+        "! Synoptique A2 et plus : colonne de droite en deux panneaux A4 (cartouche en bas, indices au-dessus), lisibles une fois le plan plié",
+        "! Coupe : Alt + clic sur un fourreau échange sa place avec le fourreau sélectionné (ses câbles suivent, Ctrl+Z pour annuler)",
+        "Claude (MCP) : échange de deux fourreaux d'un tronçon et ajout d'un indice au plan, directement dans le projet ouvert ; l'état du projet donne l'indice et son historique",
+        "Claude (MCP) : l'étude de réseau reçoit l'historique des indices et le garde dans le projet .nodial",
+        "Dossier PDF : le cartouche se remplit directement dans ses cases (renommer, déplacer, élargir, ajouter, retirer)",
+        "Aperçu des pages : vignettes plus grandes et loupe en plein écran, avec zoom et passage d'une page à l'autre"
+      ],
+      "ameliorations": [
+        "! Dossier PDF : les fourreaux des coupes ont les mêmes couleurs que dans l'éditeur (une couleur par liaison, hachures au-delà de 16)",
+        "Cartouche : une valeur trop longue passe sur deux lignes au lieu d'être coupée ; colonnes des libellés alignées",
+        "Dossier PDF : les titres trop longs sont réduits pour tenir en haut des pages",
+        "Dossier PDF : fenêtre plus grande, de taille fixe d'un onglet à l'autre ; parties du dossier présentées plus clairement",
+        "Aperçu des pages : « Réalisé avec nodial » et son logo, comme dans le PDF",
+        "Optimiser les voies est grisé quand il n'y a plus rien à optimiser",
+        "Fenêtre Projets : vignettes de réseau lisibles (branches et chambres visibles)",
+        "Dossier PDF : le choix de couleur des fourreaux des vues 3D est retiré"
+      ],
+      "corrections": [
+        "Dossier PDF : décocher une page dans l'aperçu ne fige plus la fenêtre",
+        "Synoptique A2 et plus : la mention « Réalisé avec nodial » n'est plus cachée par le cartouche"
+      ],
+      "changes": [
+        "Dossier PDF : historique des indices (date, auteur, modifications), imprimé au-dessus du cartouche du synoptique ; le premier indice vaut « Création du document »",
+        "Synoptique A2 et plus : colonne de droite en deux panneaux A4 (cartouche en bas, indices au-dessus), lisibles une fois le plan plié",
+        "Coupe : Alt + clic sur un fourreau échange sa place avec le fourreau sélectionné (ses câbles suivent, Ctrl+Z pour annuler)",
+        "Claude (MCP) : échange de deux fourreaux d'un tronçon et ajout d'un indice au plan, directement dans le projet ouvert ; l'état du projet donne l'indice et son historique",
+        "Claude (MCP) : l'étude de réseau reçoit l'historique des indices et le garde dans le projet .nodial",
+        "Dossier PDF : le cartouche se remplit directement dans ses cases (renommer, déplacer, élargir, ajouter, retirer)",
+        "Aperçu des pages : vignettes plus grandes et loupe en plein écran, avec zoom et passage d'une page à l'autre",
+        "Dossier PDF : les fourreaux des coupes ont les mêmes couleurs que dans l'éditeur (une couleur par liaison, hachures au-delà de 16)",
+        "Cartouche : une valeur trop longue passe sur deux lignes au lieu d'être coupée ; colonnes des libellés alignées",
+        "Dossier PDF : les titres trop longs sont réduits pour tenir en haut des pages",
+        "Dossier PDF : fenêtre plus grande, de taille fixe d'un onglet à l'autre ; parties du dossier présentées plus clairement",
+        "Aperçu des pages : « Réalisé avec nodial » et son logo, comme dans le PDF",
+        "Optimiser les voies est grisé quand il n'y a plus rien à optimiser",
+        "Fenêtre Projets : vignettes de réseau lisibles (branches et chambres visibles)",
+        "Dossier PDF : le choix de couleur des fourreaux des vues 3D est retiré",
+        "Dossier PDF : décocher une page dans l'aperçu ne fige plus la fenêtre",
+        "Synoptique A2 et plus : la mention « Réalisé avec nodial » n'est plus cachée par le cartouche"
+      ]
+    },
     "0.0.4-beta.4": {
       "date": "2026-12-07",
       "nouveautes": [
