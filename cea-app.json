@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.6-beta.3",
+    "version": "0.0.6",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,30 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.6-beta.3/nodial-Setup-0.0.6-beta.3.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.6/nodial-Setup-0.0.6.exe"
   },
   "changelog": {
+    "0.0.6": {
+      "date": "2026-12-07",
+      "nouveautes": [
+        "! Synoptique A2 et plus : nouveau cartouche A4 en couverture du plan plié (logos, titre du projet en grand, objet, phase, intervenants, format, dates de création et de révision, N° de plan, indice)"
+      ],
+      "ameliorations": [
+        "! Synoptique : taper dans une note ou retoucher une zone ne relance plus les calculs du réseau (voies, chambres, coupes) : la frappe redevient fluide",
+        "Tableau des indices : texte plus petit et même style que le cartouche (indice en cours en orange)",
+        "Cartouche A4 : les cases propres aux chambres (chambre, intérieur, tampons) ne figurent plus sur le synoptique"
+      ],
+      "corrections": [
+        "Tableau des indices : le fond de l'en-tête ne dépasse plus des coins arrondis du cadre"
+      ],
+      "changes": [
+        "Synoptique A2 et plus : nouveau cartouche A4 en couverture du plan plié (logos, titre du projet en grand, objet, phase, intervenants, format, dates de création et de révision, N° de plan, indice)",
+        "Synoptique : taper dans une note ou retoucher une zone ne relance plus les calculs du réseau (voies, chambres, coupes) : la frappe redevient fluide",
+        "Tableau des indices : texte plus petit et même style que le cartouche (indice en cours en orange)",
+        "Cartouche A4 : les cases propres aux chambres (chambre, intérieur, tampons) ne figurent plus sur le synoptique",
+        "Tableau des indices : le fond de l'en-tête ne dépasse plus des coins arrondis du cadre"
+      ]
+    },
     "0.0.6-beta.3": {
       "date": "2026-12-07",
       "nouveautes": [],
