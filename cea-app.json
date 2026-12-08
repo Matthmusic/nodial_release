@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.7-beta.1",
+    "version": "0.0.7-beta.2",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,28 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.7-beta.1/nodial-Setup-0.0.7-beta.1.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.7-beta.2/nodial-Setup-0.0.7-beta.2.exe"
   },
   "changelog": {
+    "0.0.7-beta.2": {
+      "date": "2026-12-08",
+      "nouveautes": [
+        "! Synoptique redressé depuis le plan réel : la chaîne principale, l'ordre de gauche à droite et le côté de chaque dérivation suivent le plan au lieu de l'ordre des noms (sur un projet déjà déplacé à la main, cliquer une fois « Disposition automatique »)"
+      ],
+      "ameliorations": [
+        "Plan réel : au zoom d'ensemble, les noms et les longueurs ne se chevauchent plus ; chaque nom prend une place libre autour de son élément, et une longueur s'affiche dès que son tronçon est assez long à l'écran",
+        "Plan réel : poser un élément ou tracer un tronçon ne fige plus la disposition du synoptique"
+      ],
+      "corrections": [
+        "Synoptique : un réseau avec des coffrets en cascade ne bloque plus la disposition automatique"
+      ],
+      "changes": [
+        "Synoptique redressé depuis le plan réel : la chaîne principale, l'ordre de gauche à droite et le côté de chaque dérivation suivent le plan au lieu de l'ordre des noms (sur un projet déjà déplacé à la main, cliquer une fois « Disposition automatique »)",
+        "Plan réel : au zoom d'ensemble, les noms et les longueurs ne se chevauchent plus ; chaque nom prend une place libre autour de son élément, et une longueur s'affiche dès que son tronçon est assez long à l'écran",
+        "Plan réel : poser un élément ou tracer un tronçon ne fige plus la disposition du synoptique",
+        "Synoptique : un réseau avec des coffrets en cascade ne bloque plus la disposition automatique"
+      ]
+    },
     "0.0.7-beta.1": {
       "date": "2026-12-07",
       "nouveautes": [
