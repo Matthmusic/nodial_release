@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.7",
+    "version": "0.0.8-beta.1",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,40 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.7/nodial-Setup-0.0.7.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.8-beta.1/nodial-Setup-0.0.8-beta.1.exe"
   },
   "changelog": {
+    "0.0.8-beta.1": {
+      "date": "2026-12-22",
+      "nouveautes": [
+        "! Chambre en DXF (menu Exporter, AutoCAD ou ZWCAD) : chaque côté équipé vu de l'intérieur, coté, avec ses fourreaux et ses câbles",
+        "! DXF 2000 hachuré : fourreaux en anneaux pleins à leur couleur, câbles pleins à la couleur de leur phase",
+        "! « Optimiser les voies » cherche en 3D, sur tout le réseau, le rangement où les câbles des liaisons se gênent le moins dans les chambres ; l'avancement s'affiche et le calcul peut être arrêté",
+        "Conflits des traversées : nodial signale les liaisons dont les câbles se toucheraient dans une chambre, avec leur grosseur (trajets théoriques et grosseurs estimées, à valider)"
+      ],
+      "ameliorations": [
+        "! Chambre 3D refaite en vrais volumes : parois en béton, fourreaux creux, câbles des traversées, conflits marqués d'une boule rouge",
+        "PDF d'une coupe : la vue 3D de la tranchée est retirée ; la chambre de tirage compatible en 3D reprend les couleurs du plan et le numéro de chaque fourreau",
+        "DXF : les cotes en mètres sont écrites au millimètre",
+        "Claude : le DXF d'un réseau contient aussi l'élévation cotée des chambres, et les voies sont données avec leurs conflits"
+      ],
+      "corrections": [
+        "DXF : deux câbles ou fourreaux aux noms longs ne sont plus confondus dans un même calque ou un même bloc",
+        "PDF : une cote de 1 000 mm ou plus s'écrit « 1 500 mm » et non plus « 1?500 mm »"
+      ],
+      "changes": [
+        "Chambre en DXF (menu Exporter, AutoCAD ou ZWCAD) : chaque côté équipé vu de l'intérieur, coté, avec ses fourreaux et ses câbles",
+        "DXF 2000 hachuré : fourreaux en anneaux pleins à leur couleur, câbles pleins à la couleur de leur phase",
+        "« Optimiser les voies » cherche en 3D, sur tout le réseau, le rangement où les câbles des liaisons se gênent le moins dans les chambres ; l'avancement s'affiche et le calcul peut être arrêté",
+        "Conflits des traversées : nodial signale les liaisons dont les câbles se toucheraient dans une chambre, avec leur grosseur (trajets théoriques et grosseurs estimées, à valider)",
+        "Chambre 3D refaite en vrais volumes : parois en béton, fourreaux creux, câbles des traversées, conflits marqués d'une boule rouge",
+        "PDF d'une coupe : la vue 3D de la tranchée est retirée ; la chambre de tirage compatible en 3D reprend les couleurs du plan et le numéro de chaque fourreau",
+        "DXF : les cotes en mètres sont écrites au millimètre",
+        "Claude : le DXF d'un réseau contient aussi l'élévation cotée des chambres, et les voies sont données avec leurs conflits",
+        "DXF : deux câbles ou fourreaux aux noms longs ne sont plus confondus dans un même calque ou un même bloc",
+        "PDF : une cote de 1 000 mm ou plus s'écrit « 1 500 mm » et non plus « 1?500 mm »"
+      ]
+    },
     "0.0.7": {
       "date": "2026-12-22",
       "nouveautes": [
