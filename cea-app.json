@@ -4,7 +4,7 @@
   "app": {
     "id": "nodial",
     "name": "nodial",
-    "version": "0.0.7-beta.3",
+    "version": "0.0.7",
     "description": {
       "short": "Coupes de fourreaux et de câbles, chambres de tirage et réseaux VRD",
       "long": "nodial dessine les coupes de fourreaux et de câbles, étudie les réseaux (chambres de tirage préformées ou maçonnées, coffrets, sorties, tronçons, continuité des liaisons, métré) et produit les dossiers PDF et DXF (AutoCAD, ZWCAD). BIG BRAIN répartit automatiquement les câbles dans les fourreaux, y compris depuis un carnet Caneco. Organisation partagée chiffrée (entreprise, clients, collaborateurs) et serveur MCP pour Claude intégrés."
@@ -79,9 +79,48 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.7-beta.3/nodial-Setup-0.0.7-beta.3.exe"
+    "downloadUrl": "https://github.com/Matthmusic/nodial_release/releases/download/v0.0.7/nodial-Setup-0.0.7.exe"
   },
   "changelog": {
+    "0.0.7": {
+      "date": "2026-12-22",
+      "nouveautes": [
+        "! Plan réel : fond de plan PDF, DXF ou DWG lié au projet (bascule « Synoptique · Plan réel »), avec une copie de secours dans le projet ; quand le fichier est modifié (nouvel indice), le plan se met à jour tout seul",
+        "Plan réel : calage de l'échelle sur une cote connue (PDF) ou lue dans le DXF, et « Recaler » sur deux repères quand un nouvel indice change d'origine",
+        "Plan réel : chambres, coffrets et sorties posés sur le plan, tronçons tracés point par point ; la longueur des tronçons tracés est mesurée d'un centre à l'autre",
+        "Plan réel : chambres dessinées à leurs dimensions réelles et orientées (poignée de rotation, Maj = pas de 15°), tranchées en bande à la largeur de leur coupe",
+        "DWG : si le convertisseur ODA File Converter manque, nodial propose de le télécharger depuis le site officiel et de l'installer (signature vérifiée)",
+        "! Synoptique redressé depuis le plan réel : la chaîne principale, l'ordre de gauche à droite et le côté de chaque dérivation suivent le plan au lieu de l'ordre des noms (sur un projet déjà déplacé à la main, cliquer une fois « Disposition automatique »)",
+        "Claude voit le plan réel du projet ouvert : fichier, échelle calée ou non, éléments posés, et pour chaque tronçon si sa longueur est mesurée sur le plan, saisie ou pas encore tracée"
+      ],
+      "ameliorations": [
+        "Panneau du tronçon : la longueur indique « Mesurée sur le plan » ou « Saisie », avec « Reprendre la mesure du plan » ; une longueur saisie n'est jamais écrasée par la mesure",
+        "Plan réel : au zoom d'ensemble, les noms et les longueurs ne se chevauchent plus ; chaque nom prend une place libre autour de son élément, et une longueur s'affiche dès que son tronçon est assez long à l'écran",
+        "Plan réel : poser un élément ou tracer un tronçon ne fige plus la disposition du synoptique",
+        "Claude peut rendre une longueur au plan (« Reprendre la mesure du plan »), et explique ce qui manque si un bout n'est pas posé ou si l'échelle n'est pas calée",
+        "Si une vue ne peut pas s'afficher, elle seule est remplacée par un message : le reste de nodial continue et le projet peut être enregistré"
+      ],
+      "corrections": [
+        "! Fenêtre blanche en cliquant sur une chambre maçonnée d'un projet créé par Claude (tampon ou zone non précisés) : les valeurs par défaut sont reprises",
+        "Synoptique : un réseau avec des coffrets en cascade ne bloque plus la disposition automatique"
+      ],
+      "changes": [
+        "Plan réel : fond de plan PDF, DXF ou DWG lié au projet (bascule « Synoptique · Plan réel »), avec une copie de secours dans le projet ; quand le fichier est modifié (nouvel indice), le plan se met à jour tout seul",
+        "Synoptique redressé depuis le plan réel : la chaîne principale, l'ordre de gauche à droite et le côté de chaque dérivation suivent le plan au lieu de l'ordre des noms (sur un projet déjà déplacé à la main, cliquer une fois « Disposition automatique »)",
+        "Plan réel : calage de l'échelle sur une cote connue (PDF) ou lue dans le DXF, et « Recaler » sur deux repères quand un nouvel indice change d'origine",
+        "Plan réel : chambres, coffrets et sorties posés sur le plan, tronçons tracés point par point ; la longueur des tronçons tracés est mesurée d'un centre à l'autre",
+        "Plan réel : chambres dessinées à leurs dimensions réelles et orientées (poignée de rotation, Maj = pas de 15°), tranchées en bande à la largeur de leur coupe",
+        "DWG : si le convertisseur ODA File Converter manque, nodial propose de le télécharger depuis le site officiel et de l'installer (signature vérifiée)",
+        "Claude voit le plan réel du projet ouvert : fichier, échelle calée ou non, éléments posés, et pour chaque tronçon si sa longueur est mesurée sur le plan, saisie ou pas encore tracée",
+        "Panneau du tronçon : la longueur indique « Mesurée sur le plan » ou « Saisie », avec « Reprendre la mesure du plan » ; une longueur saisie n'est jamais écrasée par la mesure",
+        "Plan réel : au zoom d'ensemble, les noms et les longueurs ne se chevauchent plus ; chaque nom prend une place libre autour de son élément, et une longueur s'affiche dès que son tronçon est assez long à l'écran",
+        "Plan réel : poser un élément ou tracer un tronçon ne fige plus la disposition du synoptique",
+        "Claude peut rendre une longueur au plan (« Reprendre la mesure du plan »), et explique ce qui manque si un bout n'est pas posé ou si l'échelle n'est pas calée",
+        "Si une vue ne peut pas s'afficher, elle seule est remplacée par un message : le reste de nodial continue et le projet peut être enregistré",
+        "Fenêtre blanche en cliquant sur une chambre maçonnée d'un projet créé par Claude (tampon ou zone non précisés) : les valeurs par défaut sont reprises",
+        "Synoptique : un réseau avec des coffrets en cascade ne bloque plus la disposition automatique"
+      ]
+    },
     "0.0.7-beta.3": {
       "date": "2026-12-08",
       "nouveautes": [
